@@ -1,0 +1,6 @@
+{
+  "name": "Smart N Shiny - Luxury Salon & Makeup Studio",
+  "description": "Exclusive luxury salon in Vaishali Nagar, Jaipur offering high-end hair styling, skin care, bridal makeup, spa treatments, and grooming.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
